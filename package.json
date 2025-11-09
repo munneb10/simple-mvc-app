@@ -1,0 +1,20 @@
+{
+  "name": "simple-mvc-app",
+  "version": "1.0.0",
+  "description": "A minimal MVC web app built from scratch in TypeScript — no frameworks, pure software engineering design.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": ["mvc", "typescript", "node", "software-engineering", "no-framework"],
+  "author": "Taha Shahid Alvi",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple MVC App</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background: #f5f6fa;
+      }
+      h1 {
+        color: #2f3640;
+      }
+      form {
+        margin-top: 20px;
+      }
+      input {
+        padding: 8px;
+        font-size: 16px;
+      }
+      button {
+        padding: 8px 14px;
+        background: #4cd137;
+        border: none;
+        cursor: pointer;
+        color: white;
+        border-radius: 4px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      li {
+        margin: 8px 0;
+        background: #dcdde1;
+        padding: 8px;
+        border-radius: 4px;
+      }
+      a {
+        text-decoration: none;
+        color: #e84118;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My Tasks</h1>
+    <ul>
+      {{tasks}}
+    </ul>
+
+    <form method="POST" action="/tasks">
+      <input name="title" placeholder="Add new task..." required />
+      <button>Add</button>
+    </form>
+  </body>
+</html>
